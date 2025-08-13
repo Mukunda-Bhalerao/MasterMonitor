@@ -11,9 +11,9 @@ model = tf.keras.models.load_model('image_classification_model.h5')
 labels = ['fight','gun','knife']  
 
 def send_email(detected_object):
-    sender_email = "mukundacb.dev@gmail.com"  
-    receiver_email = "mukundakkwp@gmail.com" 
-    password = "kmsh sihf wmfj geec" 
+    sender_email = ""  
+    receiver_email = "" 
+    password = "" 
 
     subject = f"Alert: {detected_object} detected!"
     body = f"Warning! A {detected_object} was detected by the camera system."
@@ -82,3 +82,4 @@ camera.release()
 cv2.destroyAllWindows()
 
 executor.shutdown()
+
